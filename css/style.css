@@ -1,0 +1,191 @@
+/* Basic reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #333;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #575757;
+}
+.brand-links {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+ 
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+}
+
+.brand-links a {
+  text-decoration: none;
+  color: white;
+  background-color:#333; /* button background */
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.brand-links a:hover {
+  background-color: #575757;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+
+/* Common text sections */
+.text,
+.text2 {
+  text-align: center;
+  padding: 10px;
+}
+
+.text h2 {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+.text-left{
+  display: flex;
+  flex-direction: row;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  text-align: left;
+  gap: 20px;
+  padding: 50px;
+    
+
+}
+  .text-right {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    text-align: right;
+    width: 50%;
+    background-color: #575757;
+    padding: 10px;
+  }
+  .text-right:hover {
+  transform: scale(1.01);
+  transition: transform 0.3s;
+}
+button {
+  font-size: 20px;
+  font-family: Poppins, sans-serif;
+  padding: 10px 20px;
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #575757;
+}
+
+/* Watch grid */
+.watch-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 10px;
+  padding: 20px;
+}
+
+.watch-grid img {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+.watch-grid img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s;
+}   
+
+.watch-grid p {
+  text-align: center;
+  margin: 5px 0;
+  background-color: #575757;
+    color: white;
+    padding: 5px;
+}
+
+
+/* Image row */
+.images {
+  background-color: #575757;
+  width: 50%;
+  color: white;
+  padding: 10px;
+  /* display: flex; */
+  /* justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px; */
+}
+
+/* .images img {
+  max-width: 45%;
+  border-radius: 8px;
+} */
+.images img:hover {
+  transform: scale(1.01);
+  transition: transform 0.3s;
+}
+
+/* Image row */
+.image2 {
+ 
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.image2 img {
+  max-width: 45%;
+  border-radius: 8px;
+}
+.image2 img:hover {
+  transform: scale(1.01);
+  transition: transform 0.3s;
+}
+
+
+/* Topics section */
+.topics {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 10px;
+}
+
+.topics img {
+  width: 150px;
+}
+
+
+
